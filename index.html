@@ -9,152 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..700&display=swap">
-  <style>
-    :root {
-      --paper: #f6f7f8;
-      --ink: #14233a;        /* deep navy, used for all text and solid fills */
-      --muted: #56637a;
-      --rule: #d8dde4;
-      --well: #e7eaee;       /* image placeholders, skill tags */
-      --accent: #1f5fd1;     /* engineering blue: links, hover, primary action */
-      --accent-soft: #d7e3f8;
-      --grad: linear-gradient(100deg, #4f95ec 0%, #1f5fd1 55%, #0f2f78 100%);
-      --max: 1120px;
-      --gutter: clamp(20px, 4vw, 40px);
-      --font: 'Archivo', system-ui, -apple-system, 'Segoe UI', sans-serif;
-      --stretch: 125%;
-    }
-
-    *, *::before, *::after { box-sizing: border-box; }
-    * { margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; scroll-padding-top: 80px; }
-    body {
-      font-family: var(--font);
-      font-size: 17px;
-      line-height: 1.6;
-      color: var(--ink);
-      background: var(--paper);
-      -webkit-font-smoothing: antialiased;
-      text-rendering: optimizeLegibility;
-    }
-    img { display: block; max-width: 100%; }
-    a { color: inherit; text-decoration: none; }
-    ::selection { background: var(--accent-soft); color: var(--ink); }
-    :focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; border-radius: 2px; }
-
-    .wrap { max-width: var(--max); margin: 0 auto; padding: 0 var(--gutter); }
-
-    .skip {
-      position: absolute; left: 12px; top: -48px;
-      background: var(--ink); color: var(--paper);
-      padding: 8px 14px; border-radius: 4px; z-index: 100;
-    }
-    .skip:focus { top: 12px; }
-
-    /* Wide-set headings: the one typographic move on the page */
-    .wide { font-stretch: var(--stretch); font-weight: 600; letter-spacing: -0.015em; }
-
-    /* ---------- Header ---------- */
-    header {
-      position: sticky; top: 0; z-index: 50;
-      background: var(--paper);
-      border-bottom: 1px solid var(--rule);
-    }
-    nav { display: flex; align-items: center; justify-content: space-between; height: 60px; gap: 16px; }
-    .brand { font-stretch: var(--stretch); font-weight: 600; font-size: 1rem; }
-    .nav-links { display: flex; gap: 28px; list-style: none; font-size: 0.95rem; }
-    .nav-links a { color: var(--muted); }
-    .nav-links a:hover { color: var(--accent); }
-
-    /* ---------- Hero ---------- */
-    .hero { padding: clamp(48px, 8vw, 96px) 0 clamp(48px, 7vw, 80px); }
-    .hero-grid { display: grid; grid-template-columns: 1fr auto; gap: 56px; align-items: end; }
-    .kicker { color: var(--muted); font-size: 0.95rem; }
-    h1 {
-      font-size: clamp(2.5rem, 7vw, 5.2rem);
-      line-height: 0.98;
-      margin: 12px 0 24px;
-    }
-    h1 em { display: block; font-style: normal; font-weight: 400; color: var(--muted); }
-    .lede { font-size: 1.2rem; line-height: 1.5; max-width: 30em; }
-    .headshot {
-      width: 240px; aspect-ratio: 4 / 5;
-      border-radius: 4px; overflow: hidden; background: var(--well);
-    }
-    .headshot img { width: 100%; height: 100%; object-fit: cover; }
-
-    /* ---------- Sections ---------- */
-    section { padding: clamp(56px, 8vw, 88px) 0; border-top: 1px solid var(--rule); }
-    h2 { font-size: clamp(1.7rem, 3.2vw, 2.3rem); line-height: 1.1; }
-
-    /* ---------- About ---------- */
-    .about-grid { display: grid; grid-template-columns: 1fr 2fr; gap: 48px; }
-    .about-text { max-width: 38em; }
-    .about-text p { font-size: 1.08rem; margin-bottom: 18px; }
-    .about-text h3 { font-size: 0.95rem; font-weight: 600; margin: 32px 0 12px; }
-    .skills { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; }
-    .skills li { font-size: 0.92rem; padding: 4px 12px; background: var(--well); border-radius: 3px; }
-    .skill-groups { display: grid; gap: 14px; }
-    .skill-groups h4 { font-size: 0.88rem; font-weight: 500; color: var(--muted); margin-bottom: 6px; }
-
-    .pub { margin-top: 14px; font-size: 0.92rem; color: var(--ink); }
-
-    /* ---------- Projects ---------- */
-    .section-head { display: flex; justify-content: space-between; align-items: baseline; gap: 24px; margin-bottom: 40px; }
-    .count { color: var(--muted); font-size: 0.95rem; }
-
-    .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 56px 40px; }
-    .project { display: block; }
-    .media {
-      aspect-ratio: 3 / 2; border-radius: 4px; overflow: hidden;
-      background: var(--well); margin-bottom: 16px;
-      outline: 1px solid transparent; outline-offset: -1px;
-    }
-    .media img { width: 100%; height: 100%; object-fit: cover; }
-    .project:hover .media { outline-color: var(--accent); }
-
-    .project h3 {
-      font-size: 1.3rem; font-weight: 600; line-height: 1.25;
-      display: inline; margin-bottom: 6px;
-      background: var(--grad) no-repeat left bottom / 0% 3px;
-      padding-bottom: 4px;
-      transition: background-size .35s ease, color .2s;
-    }
-    .project h3 + p { margin-top: 8px; }
-    .project:hover h3 { background-size: 100% 3px; }
-    .project p { color: var(--muted); max-width: 34em; }
-
-    .project.featured {
-      grid-column: 1 / -1;
-      display: grid; grid-template-columns: 3fr 2fr; gap: 40px; align-items: center;
-      padding-bottom: 56px; border-bottom: 1px solid var(--rule);
-    }
-    .project.featured .media { margin-bottom: 0; aspect-ratio: 16 / 10; }
-    .project.featured h3 { font-size: clamp(1.6rem, 3vw, 2.2rem); font-stretch: var(--stretch); line-height: 1.15; }
-    .project.featured p { margin-top: 14px; font-size: 1.05rem; }
-
-    /* ---------- Contact ---------- */
-    .closing h2 { font-size: clamp(2rem, 5vw, 3.4rem); margin: 8px 0 14px; }
-    .closing h2 em { font-style: normal; }
-    .closing p { color: var(--muted); font-size: 1.1rem; max-width: 30em; margin-bottom: 32px; }
-    .actions { display: flex; gap: 12px; flex-wrap: wrap; }
-    .btn {
-      display: inline-block; padding: 12px 22px; border-radius: 4px;
-      font-weight: 500; border: 1.5px solid var(--ink);
-    }
-    .btn:hover { border-color: var(--accent); color: var(--accent); }
-    .btn.primary { background: var(--grad); border-color: transparent; color: #fff; background-size: 160% 100%; background-position: 0% 0; transition: background-position .4s ease; }
-    .btn.primary:hover { background-position: 100% 0; color: #fff; border-color: transparent; }
-
-    footer { border-top: 1px solid var(--rule); padding: 24px 0; font-size: 0.88rem; color: var(--muted); }
-    footer .wrap { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
-
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      .project h3, .btn.primary { transition: none; }
-    }
-
-  </style>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
@@ -163,8 +18,9 @@
     <nav class="wrap" aria-label="Main">
       <a href="#top" class="brand">Drake Elliott</a>
       <ul class="nav-links">
-        <li><a href="#about">About</a></li>
+        <li class="nav-about"><a href="#about">About</a></li>
         <li><a href="#projects">Work</a></li>
+        <li class="nav-notes"><a href="notes.html">Notes</a></li>
         <li><a href="#resume">Resume</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
@@ -256,8 +112,8 @@
 
         <div class="grid">
 
-          <a class="project featured" href="soft robots/elliott_drake180_sb_dme_2026_thesis_reduced.pdf" target="_blank" rel="noopener">
-            <div class="media"><img src="soft robots/gripper mechanism.png" alt="Soft robotic gripper mechanism" loading="lazy" decoding="async"></div>
+          <a class="project featured" href="projects/soft-gripper.html">
+            <div class="media"><img src="images/soft-gripper.jpg" alt="Soft robotic gripper with three vine robots looped closed" loading="lazy" decoding="async"></div>
             <div>
               <h3>Soft Robotic Gripper</h3>
               <p>A pneumatic steering articulation system for soft growing robots navigating tightly constrained spaces, with custom soft actuators and predictive kinematic models of deflection and bending during deployment.</p>
@@ -265,51 +121,51 @@
             </div>
           </a>
 
-          <a class="project" href="009 polar/polar presentation drake elliott.pdf" target="_blank" rel="noopener">
-            <div class="media"><img src="009 polar/POLAR Product Shot FINAL.png" alt="Personal ice resurfacer" loading="lazy" decoding="async"></div>
+          <a class="project" href="projects/ice-resurfacer.html">
+            <div class="media"><img src="images/ice-resurfacer.jpg" alt="Personal ice resurfacer" loading="lazy" decoding="async"></div>
             <h3>Personal Ice Resurfacer</h3>
             <p>A portable resurfacer for backyard and pond rinks, using a custom rotary cutter and automated hot water distribution to restore uneven ice. Built in MIT’s 2.009 Product Engineering, where I was system integrator and thermofluid subsystem engineer.</p>
           </a>
 
           <a class="project" href="https://spring-loaded-double-pentograph-robot.github.io/" target="_blank" rel="noopener">
-            <div class="media"><img src="sldp/cad_ss.png" alt="Exercise assistive device CAD" loading="lazy" decoding="async"></div>
+            <div class="media"><img src="images/exercise-device.jpg" alt="Exercise assistive device CAD" loading="lazy" decoding="async"></div>
             <h3>Exercise Assistive Device</h3>
             <p>A robotic mechanism that protects elderly users from falls during exercise without restricting natural movement. It supports users up to 90 kg with under 100 ms response, and averaged 71.5% body-weight support during falls across 13-subject trials.</p>
             <p class="pub">Published at IEEE RO-MAN 2025, Kazue Tanie Award (Best Paper) finalist.</p>
           </a>
 
-          <a class="project" href="008 yoyo/team h yoyo poster.pdf" target="_blank" rel="noopener">
-            <div class="media"><img src="008 yoyo/yoyo cad.png" alt="Yo-yo CAD model" loading="lazy" decoding="async"></div>
+          <a class="project" href="projects/yoyo.html">
+            <div class="media"><img src="images/yoyo.jpg" alt="Yo-yo CAD model" loading="lazy" decoding="async"></div>
             <h3>Custom Yo-Yo Manufacturing</h3>
             <p>Fifty yo-yos with an integrated speaker, designed around press-fit mechanics and cost-effective production at scale. Built in MIT’s 2.008 on a team of six: I designed the cap and made the shoulder bolts, and re-machining the cap mold for shrinkage raised press-fit interference from 0.005" to 0.019".</p>
           </a>
 
-          <a class="project" href="671 paper/Elliott_D_GoForth_FinalPaper_ForceAsymmetry_2Column.pdf" target="_blank" rel="noopener">
-            <div class="media"><img src="671 paper/catch_position.jpeg" alt="Rower on a dynamic ergometer" loading="lazy" decoding="async"></div>
+          <a class="project" href="projects/rowing-force-analysis.html">
+            <div class="media"><img src="images/rowing.jpg" alt="Eight-person crew at the catch" loading="lazy" decoding="async"></div>
             <h3>Force Analysis in Rowing</h3>
             <p>Measuring how stroke rate affects force asymmetry on a rower's body, using a dynamic ergometer and real-time sensing. Footplate asymmetry rose about 5% with each step up in stroke rate, while the seat held a steady 103.5 N left–right difference, suggesting the body damps the imbalance.</p>
           </a>
 
-          <a class="project" href="007 robot/007 robot portfolio.pdf" target="_blank" rel="noopener">
-            <div class="media"><img src="007 robot/bevo_robot.jpg" alt="Competition robot" loading="lazy" decoding="async"></div>
+          <a class="project" href="projects/competition-robot.html">
+            <div class="media"><img src="images/competition-robot.jpg" alt="Competition robot" loading="lazy" decoding="async"></div>
             <h3>Competition Robot</h3>
             <p>A solo-built remote-controlled robot for a class-wide competition, fabricated with sheet metal forming and waterjet cutting.</p>
           </a>
 
-          <a class="project" href="678 robot/678 robot portfolio (1).pdf" target="_blank" rel="noopener">
-            <div class="media"><img src="678 robot/678 robot.png" alt="Line-following robot" loading="lazy" decoding="async"></div>
+          <a class="project" href="projects/line-following-robot.html">
+            <div class="media"><img src="images/line-robot.jpg" alt="Line-following robot" loading="lazy" decoding="async"></div>
             <h3>Line-Following Robot</h3>
             <p>An autonomous robot using C++, an H-bridge motor driver, and photoresistors to follow a line, run a course, and recover its path when lost.</p>
           </a>
 
-          <a class="project" href="00b toy/toy design portfolio.pdf" target="_blank" rel="noopener">
-            <div class="media"><img src="00b toy/00b toy cropped.jpg" alt="Blaster-style target game" loading="lazy" decoding="async"></div>
+          <a class="project" href="projects/toy-design.html">
+            <div class="media"><img src="images/toy.jpg" alt="Blaster-style target game" loading="lazy" decoding="async"></div>
             <h3>Toy Product Design</h3>
             <p>A blaster-style target game using RF and IR signals to link its components to a custom central hub.</p>
           </a>
 
-          <a class="project" href="cryo pump/cryogenic pump portfolio.pdf" target="_blank" rel="noopener">
-            <div class="media"><img src="cryo pump/pump cad.png" alt="Cryogenic pump CAD model" loading="lazy" decoding="async"></div>
+          <a class="project" href="projects/cryogenic-pump.html">
+            <div class="media"><img src="images/cryo-pump.jpg" alt="Cryogenic pump CAD model" loading="lazy" decoding="async"></div>
             <h3>Cryogenic Pump</h3>
             <p>A liquid nitrogen pump prototype with a novel impeller design to prevent cavitation, designed, built, and tested.</p>
           </a>
@@ -325,8 +181,8 @@
         <h2 class="wide">Let's <em>build</em> something.</h2>
         <p>Happy to talk robotics, mechanical design, or whatever you're working on.</p>
         <div class="actions">
-          <a href="Elliott_Drake_Resume_Nov_26.pdf" target="_blank" rel="noopener" class="btn primary">Resume ↓</a>
-          <a href="mailto:drake180@mit.edu" class="btn">Email</a>
+          <a href="Elliott_Drake_Resume_Jan_27.pdf" target="_blank" rel="noopener" class="btn primary">Resume ↓</a>
+          <a href="mailto:drakehelliott@outlook.com" class="btn">Email</a>
           <a href="https://www.linkedin.com/in/drake-elliott" target="_blank" rel="noopener" class="btn">LinkedIn</a>
         </div>
       </div>

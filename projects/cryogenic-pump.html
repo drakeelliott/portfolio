@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cryogenic Pump | Drake Elliott</title>
+  <meta name="description" content="A long-coupled liquid nitrogen pump prototype with a custom impeller.">
+  <meta name="theme-color" content="#f6f7f8">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..700&display=swap">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+
+  <header>
+    <nav class="wrap" aria-label="Main">
+      <a href="../index.html" class="brand">Drake Elliott</a>
+      <ul class="nav-links">
+        <li class="nav-about"><a href="../index.html#about">About</a></li>
+        <li><a href="../index.html#projects">Work</a></li>
+        <li class="nav-notes"><a href="../notes.html">Notes</a></li>
+        <li><a href="../index.html#resume">Resume</a></li>
+        <li><a href="../index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="page">
+    <div class="wrap">
+      <a class="back" href="../index.html#projects">← All work</a>
+      <h1 class="wide">Cryogenic Pump</h1>
+      <p class="meta">2023</p>
+
+      <div class="write-up">
+        <div class="text">
+          <p>A prototype cryogenic pump for liquid nitrogen, focused on minimizing cavitation and vapor phase. I designed and fabricated the pump, then designed and built a testing loop to characterize its performance.</p>
+          <p>A metal shaft separates the magnetic motor from the fluid collector, which keeps the motor away from cryogenic temperatures. I modeled much of the assembly in CAD and 3D printed many of the parts for quick, low-cost testing. Much of my research went into a novel impeller design to prevent cavitation at these conditions.</p>
+          <p>The prototype ran through over 100 hours of endurance testing.</p>
+        </div>
+        <figure><img src="../images/cryo-pump.jpg" alt="Section view of the fluid collector"><figcaption>Fluid collector with inducer and impeller</figcaption></figure>
+      </div>
+
+      <div class="photos even">
+        <figure class="third"><img src="../images/cryo-impeller.jpg" alt="CAD model of the impeller" loading="lazy"><figcaption>Final impeller design</figcaption></figure>
+        <figure class="third"><img src="../images/cryo-motor.jpg" alt="CAD model of the magnetic motor and housing" loading="lazy"><figcaption>Magnetic motor attachment</figcaption></figure>
+        <figure class="third"><img src="../images/cryo-motor-section.jpg" alt="Section view of the motor attachment" loading="lazy"><figcaption>Motor attachment, section view</figcaption></figure>
+      </div>
+
+      <div class="pager">
+        <a href="../index.html#projects">← All work</a>
+        <a href="soft-gripper.html">Soft Robotic Gripper →</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>&copy; <span id="year">2026</span> Drake Elliott</span>
+      <span>Mechanical Engineer</span>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

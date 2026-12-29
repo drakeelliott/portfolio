@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Line-Following Robot | Drake Elliott</title>
+  <meta name="description" content="An autonomous line-following robot with custom electronics and C++ control.">
+  <meta name="theme-color" content="#f6f7f8">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..700&display=swap">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+
+  <header>
+    <nav class="wrap" aria-label="Main">
+      <a href="../index.html" class="brand">Drake Elliott</a>
+      <ul class="nav-links">
+        <li class="nav-about"><a href="../index.html#about">About</a></li>
+        <li><a href="../index.html#projects">Work</a></li>
+        <li class="nav-notes"><a href="../notes.html">Notes</a></li>
+        <li><a href="../index.html#resume">Resume</a></li>
+        <li><a href="../index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="page">
+    <div class="wrap">
+      <a class="back" href="../index.html#projects">← All work</a>
+      <h1 class="wide">Line-Following Robot</h1>
+      <p class="meta">Fall 2023</p>
+
+      <div class="write-up">
+        <div class="text">
+          <p>The goal was to design the electronics and control algorithm for a robot that could navigate a set course on its own.</p>
+          <p>My partner and I used an H-bridge motor driver to deliver power and photoresistors to guide the robot. The C++ algorithm combines proportional line following with a search routine that finds the path again if the robot gets lost.</p>
+          <p>It finished the course in just over a minute without getting lost. <a href="https://drive.google.com/file/d/1LZdTvzKGogjjGoSU61ZP-xexYs824t8c/view" target="_blank" rel="noopener">Watch the competition run</a></p>
+        </div>
+        <figure><img src="../images/line-robot.jpg" alt="Side view of the line-following robot"></figure>
+      </div>
+
+      <div class="photos tall">
+        <figure class="third"><img src="../images/line-robot-front.jpg" alt="Front view of the robot" loading="lazy"></figure>
+        <figure class="third"><img src="../images/line-robot-top.jpg" alt="Top view of the robot's electronics" loading="lazy"></figure>
+        <figure class="third"><img src="../images/line-robot-course.jpg" alt="The robot being placed on the course" loading="lazy"></figure>
+      </div>
+
+      <div class="pager">
+        <a href="../index.html#projects">← All work</a>
+        <a href="toy-design.html">Toy Product Design →</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>&copy; <span id="year">2026</span> Drake Elliott</span>
+      <span>Mechanical Engineer</span>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

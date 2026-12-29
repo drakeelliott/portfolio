@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Custom Yo-Yo Manufacturing | Drake Elliott</title>
+  <meta name="description" content="Fifty yo-yos with an integrated speaker, built in MIT 2.008.">
+  <meta name="theme-color" content="#f6f7f8">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..700&display=swap">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+
+  <header>
+    <nav class="wrap" aria-label="Main">
+      <a href="../index.html" class="brand">Drake Elliott</a>
+      <ul class="nav-links">
+        <li class="nav-about"><a href="../index.html#about">About</a></li>
+        <li><a href="../index.html#projects">Work</a></li>
+        <li class="nav-notes"><a href="../notes.html">Notes</a></li>
+        <li><a href="../index.html#resume">Resume</a></li>
+        <li><a href="../index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="page">
+    <div class="wrap">
+      <a class="back" href="../index.html#projects">← All work</a>
+      <h1 class="wide">Custom Yo-Yo Manufacturing</h1>
+      <p class="meta">MIT 2.008 Design and Manufacturing II, Fall 2024</p>
+
+      <div class="text intro">
+        <p>Fifty yo-yos with an integrated speaker, designed around press-fit mechanics and cost-effective production at scale. I designed the cap and made the shoulder bolts.</p>
+        <p>The speaker press fit was the hardest part. The press-fit equation gave a first estimate of 0.015" interference, but shrinkage left us at around 0.005". Re-machining the cap mold to allow for shrinkage raised it to 0.019", which held up better in drop tests.</p>
+      </div>
+
+      <div class="deck poster" data-pdf="../008 yoyo/team h yoyo poster.pdf" data-title="Yo-yo project poster"></div>
+      <p class="more"><a href="../008%20yoyo/team%20h%20yoyo%20poster.pdf" target="_blank" rel="noopener">Poster (PDF)</a></p>
+
+      <div class="pager">
+        <a href="../index.html#projects">← All work</a>
+        <a href="rowing-force-analysis.html">Force Analysis in Rowing →</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>&copy; <span id="year">2026</span> Drake Elliott</span>
+      <span>Mechanical Engineer</span>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+  <script type="module" src="../slides.js"></script>
+</body>
+</html>

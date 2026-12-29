@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toy Product Design | Drake Elliott</title>
+  <meta name="description" content="Shooting Stars, a blaster-style target game linked by RF and IR.">
+  <meta name="theme-color" content="#f6f7f8">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..700&display=swap">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+
+  <header>
+    <nav class="wrap" aria-label="Main">
+      <a href="../index.html" class="brand">Drake Elliott</a>
+      <ul class="nav-links">
+        <li class="nav-about"><a href="../index.html#about">About</a></li>
+        <li><a href="../index.html#projects">Work</a></li>
+        <li class="nav-notes"><a href="../notes.html">Notes</a></li>
+        <li><a href="../index.html#resume">Resume</a></li>
+        <li><a href="../index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="page">
+    <div class="wrap">
+      <a class="back" href="../index.html#projects">← All work</a>
+      <h1 class="wide">Toy Product Design</h1>
+      <p class="meta">“Shooting Stars”, Spring 2023</p>
+
+      <div class="write-up">
+        <div class="text">
+          <p>A game where players wear a blaster-style glove and shoot at star targets when they light up. Each hit scores points, which are tracked on a central hub.</p>
+          <p>The targets talk to the hub over RF, and the glove talks to the targets over IR. One of my main tasks was designing the physical components and the housings for the electronics, using CAD, 3D printing, laser cutting, and other machine shop techniques.</p>
+          <p>We demonstrated it to the school in a campus-wide presentation.</p>
+        </div>
+        <figure><img src="../images/toy-set.jpg" alt="Three star targets on stands next to a toy rocket"><figcaption>Star targets and the rocket</figcaption></figure>
+      </div>
+
+      <div class="photos pair">
+        <figure><img src="../images/toy-glove.jpg" alt="Front and back of the blaster glove" loading="lazy"><figcaption>Blaster glove</figcaption></figure>
+        <figure><img src="../images/toy-demo.jpg" alt="Two players on stage playing the game" loading="lazy"><figcaption>Campus demo</figcaption></figure>
+      </div>
+
+      <div class="pager">
+        <a href="../index.html#projects">← All work</a>
+        <a href="cryogenic-pump.html">Cryogenic Pump →</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>&copy; <span id="year">2026</span> Drake Elliott</span>
+      <span>Mechanical Engineer</span>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

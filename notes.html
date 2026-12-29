@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notes | Drake Elliott</title>
+  <meta name="description" content="Small builds and short write-ups by Drake Elliott.">
+  <meta name="robots" content="noindex"> <!-- delete this line when the page goes live -->
+  <meta name="theme-color" content="#f6f7f8">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+
+  <header>
+    <nav class="wrap" aria-label="Main">
+      <a href="index.html" class="brand">Drake Elliott</a>
+      <ul class="nav-links">
+        <li class="nav-about"><a href="index.html#about">About</a></li>
+        <li><a href="index.html#projects">Work</a></li>
+        <li class="nav-notes"><a href="notes.html" aria-current="page">Notes</a></li>
+        <li><a href="index.html#resume">Resume</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="page">
+    <div class="wrap">
+      <h1 class="wide">Notes</h1>
+      <p class="meta">Small builds and short write-ups</p>
+
+      <!-- To add a note: copy one whole <article> block, paste it at the top, and edit it. Newest first. -->
+
+      <article class="note" id="sample-note">
+        <time datetime="2026-12">Month 2026</time>
+        <div>
+          <h2>Sample note title</h2>
+          <p>Placeholder. What it is, why I made it, and the one thing worth knowing about how it works.</p>
+          <!-- Photo (optional): save it in the images folder, then uncomment this line
+          <figure><img src="images/your-photo.jpg" alt="Describe the photo" loading="lazy"><figcaption>Caption</figcaption></figure>
+          -->
+        </div>
+      </article>
+
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>&copy; <span id="year">2026</span> Drake Elliott</span>
+      <span>Mechanical Engineer</span>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

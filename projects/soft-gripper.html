@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Soft Robotic Gripper | Drake Elliott</title>
+  <meta name="description" content="Active steering in small scale soft growing robots, an MIT mechanical engineering thesis.">
+  <meta name="theme-color" content="#f6f7f8">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..700&display=swap">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+
+  <header>
+    <nav class="wrap" aria-label="Main">
+      <a href="../index.html" class="brand">Drake Elliott</a>
+      <ul class="nav-links">
+        <li class="nav-about"><a href="../index.html#about">About</a></li>
+        <li><a href="../index.html#projects">Work</a></li>
+        <li class="nav-notes"><a href="../notes.html">Notes</a></li>
+        <li><a href="../index.html#resume">Resume</a></li>
+        <li><a href="../index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="page">
+    <div class="wrap">
+      <a class="back" href="../index.html#projects">← All work</a>
+      <h1 class="wide">Soft Robotic Gripper</h1>
+      <p class="meta">MIT B.S. thesis, May 2026</p>
+
+      <div class="text intro">
+        <p>A pneumatic steering articulation system for soft growing robots navigating tightly constrained spaces, with custom soft actuators and predictive kinematic models of deflection and bending during deployment.</p>
+        <p>The steering reached 4.74°/cm curvature and 229.4° loop closure. Integrated into a three-appendage gripper on a UR10 arm, the 1.4 kg assembly lifted 6.3 kg, and the MATLAB kinematic model matched to 0.55 cm RMSE at full actuation.</p>
+      </div>
+
+
+      <div class="deck" data-pdf="../soft robots/thesis slides.pdf" data-title="Soft Robotic Gripper thesis slides">
+        <video data-slide="3" data-box="42.23 24.67 53.25 53.64" src="../soft robots/gripper demo.mp4" preload="metadata" aria-label="Gripper growing around a load and lifting it, 32 times speed"></video>
+        <video data-slide="18" data-box="4.5 24.67 40.46 54.67" src="../soft robots/eversion.mp4" preload="metadata" aria-label="Vine robots everting, 16 times speed"></video>
+        <video data-slide="18" data-box="51.86 24.67 43.61 54.67" src="../soft robots/grasp.mp4" preload="metadata" aria-label="Grasping example, 16 times speed"></video>
+      </div>
+      <p class="more"><a href="../soft%20robots/elliott_drake180_sb_dme_2026_thesis_reduced.pdf" target="_blank" rel="noopener">Full thesis (PDF)</a></p>
+
+      <div class="pager">
+        <a href="../index.html#projects">← All work</a>
+        <a href="ice-resurfacer.html">Personal Ice Resurfacer →</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>&copy; <span id="year">2026</span> Drake Elliott</span>
+      <span>Mechanical Engineer</span>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+  <script type="module" src="../slides.js"></script>
+</body>
+</html>
